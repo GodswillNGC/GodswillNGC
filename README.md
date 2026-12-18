@@ -2,7 +2,7 @@
 
 **Data Analyst | Business Intelligence Analyst — SQL, Power BI & Excel**
 
-I help businesses make sense of their data: turning messy datasets into clear stories, dashboards that get used, and models that help teams plan. I also run [NGC Intelligence Hub](https://www.ngcintel.com), a virtual tech education academy.
+I help businesses make sense of their data: turning messy datasets into clear stories, dashboards that get used, and models that help teams plan. I am also the Founder of [NGC Intelligence Hub](https://www.ngcintel.com), a virtual tech academy providing live instructor-led training, reliable mentorship and verifiable certificates.
 
 ## What I do
 
@@ -23,7 +23,7 @@ PostgreSQL / SQL / DAX / Power BI — executive KPI reporting (Total Export Reve
 
 ## Work with me
 
-- **Book a free Project Discovery Call or a consultation:** [cal.com/Godswill-Ndubuisi](https://cal.com/Godswill-Ndubuisi) — free 15-minute Project Discovery Call, Data Analytics Consultation ($50), Technology Consultation ($30), Academic & Research Guidance ($25)
+- **Book a free Project Discovery Call or a consultation:** [cal.com/Godswill-Ndubuisi](https://cal.com/Godswill-Ndubuisi) — free 15-minute Project Discovery Call, Data Analytics Consultation (60 min, $50), Technology Consultation (60 min, $30), Academic Success Consultation (60 min, $25)
 - **Learn with NGC:** [ngcintel.com](https://www.ngcintel.com) — live instructor-led tech training with verifiable certificates
 - **LinkedIn:** [linkedin.com/in/Godswill-Ndubuisi](https://www.linkedin.com/in/Godswill-Ndubuisi)
 - **Email:** godswill.ngc@gmail.com · **WhatsApp:** [+234 810 284 0145](https://wa.me/2348102840145)
