@@ -23,7 +23,7 @@ PostgreSQL / SQL / DAX / Power BI — executive KPI reporting (Total Export Reve
 
 ## Work with me
 
-- **Book a consultation:** [cal.com/Godswill-Ndubuisi](https://cal.com/Godswill-Ndubuisi) — Data Analytics Consultation ($50), Technology Consultation ($30), Academic & Research Guidance ($25)
+- **Book a free Project Discovery Call or a consultation:** [cal.com/Godswill-Ndubuisi](https://cal.com/Godswill-Ndubuisi) — free 15-minute Project Discovery Call, Data Analytics Consultation ($50), Technology Consultation ($30), Academic & Research Guidance ($25)
 - **Learn with NGC:** [ngcintel.com](https://www.ngcintel.com) — live instructor-led tech training with verifiable certificates
 - **LinkedIn:** [linkedin.com/in/Godswill-Ndubuisi](https://www.linkedin.com/in/Godswill-Ndubuisi)
 - **Email:** info@ngcintel.com · **WhatsApp:** +234 707 233 8807
