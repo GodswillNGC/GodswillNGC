@@ -1,60 +1,33 @@
-## Hi there, I'm Godswill. 👋
+# Hi there, I'm Godswill
 
-<div align="center">
-  <!--  You can customize the typing text in the "lines=" section of the URL below -->
-  <!--  For an ampersand (&), use &amp; (e.g., Analytics+%26+Optimization) -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+Analyst+%7C+Business+Intelligence;Data+Analyst;Turning+raw+data+into+clear+insights+with+SQL,+Excel,+and+Power+BI
-; alt="Typing SVG" />
-</div>
+**Data Analyst | Business Intelligence Analyst — SQL, Power BI & Excel**
 
+I help businesses make sense of their data: turning messy datasets into clear stories, dashboards that get used, and models that help teams plan. I also run [NGC Intelligence Hub](https://www.ngcintel.com), a virtual tech education academy.
 
-<p align="center">
-  <a href="https://linkedin.com/in/godswill-ndubuisi">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
-  </a>
+## What I do
 
-  <a href="mailto:godswillndubuisi71@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail">
-  </a>
-</p>
+- Microsoft Excel data analysis
+- Power BI dashboard development
+- Data cleaning and transformation
+- Business reporting and data visualisation
+- Data interpretation and business intelligence solutions
+- Professional data analytics consultation
 
-## About Me 
-I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
+## Featured projects
 
-My focus is on building dashboards that get used, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
+### [E-Commerce Business Intelligence Portfolio](https://github.com/GodswillNGC/E-Commerce-Business-Intelligence-Portfolio)
+Interactive Power BI dashboard for e-commerce analytics — sales performance, customer behaviour, category insights and geographic distribution, with DAX-driven KPIs (Total Revenue, Total Orders, Average Order Value), cross-filtering and multi-page navigation. Built on a fictional 2023 orders dataset.
 
-
-<!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### Recent Projects
 ### [Global Petroleum Export Performance Analysis](https://github.com/GodswillNGC/Global-Petroleum-Export-Performance-Analysis)
+PostgreSQL / SQL / DAX / Power BI — executive KPI reporting (Total Export Revenue, Total Export Volume, Average Revenue per Barrel, OPEC Revenue Contribution %), revenue trends, OPEC vs non-OPEC insights and regional dashboards for Africa, the Americas and Europe.
 
-### [E-Commerce Business Intelligence](https://github.com/GodswillNGC/E-Commerce-Business-Intelligence-Portfolio)
+## Work with me
 
-      
-## Technical Skillset
+- **Book a consultation:** [cal.com/Godswill-Ndubuisi](https://cal.com/Godswill-Ndubuisi) — Data Analytics Consultation ($50), Technology Consultation ($30), Academic & Research Guidance ($25)
+- **Learn with NGC:** [ngcintel.com](https://www.ngcintel.com) — live instructor-led tech training with verifiable certificates
+- **LinkedIn:** [linkedin.com/in/Godswill-Ndubuisi](https://www.linkedin.com/in/Godswill-Ndubuisi)
+- **Email:** info@ngcintel.com · **WhatsApp:** +234 707 233 8807
 
-<!-- This section uses Shields.io badges. You can customize them or create your own!-->
+## Technical skillset
 
-#### Data Analysis & Visualization
-<p>
-  <!-- 💡 Go to Shields.io to create your own badges -->
-  <img src="https://img.shields.io/badge/SQL-Expert-4479A1?style=flat" alt="SQL Skill Badge">
-  <img src="https://img.shields.io/badge/Power%20BI-Expert-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Skill Badge">
-  <img src="https://img.shields.io/badge/Excel-Expert-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
-</p>
-
-
-#### Business Intelligence & Analytics
-
-
-<p>
-  <img src="https://img.shields.io/badge/Data%20Visualization-Advanced-FF6B6B?style=flat" alt="Data Visualization Skill Badge">
-  
-  <img src="https://img.shields.io/badge/KPI%20Reporting-Experienced-4ECDC4?style=flat" alt="KPI Reporting Skill Badge">
-  
-  <img src="https://img.shields.io/badge/Data%20Modeling-Advanced-45B7D1?style=flat" alt="Data Modeling Skill Badge">
-  
-  <img src="https://img.shields.io/badge/Dashboard%20Development-Advanced-96CEB4?style=flat" alt="Dashboard Development Skill Badge">
-  
-  <img src="https://img.shields.io/badge/Data%20Storytelling-Experienced-F7B801?style=flat" alt="Data Storytelling Skill Badge">
-</p>
+SQL · Power BI · Excel · Data Visualization · KPI Reporting · Data Modeling · Dashboard Development · Data Storytelling
